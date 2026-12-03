@@ -8,7 +8,7 @@ Pipeline completo en Python y OpenCV para calibración de cámaras estéreo, rec
 
 | Archivo | Descripción |
 | :--- | :--- |
-| **`calibration_images.py`** | Captura pares sincronizados de imágenes del tablero de ajedrez desde ambas cámaras y los guarda en las carpetas `I/` (izquierda) y `D/` (derecha). |
+| **`calibration_images.py`** | Captura pares sincronizados de imágenes del tablero de ajedrez desde ambas cámaras y los guarda en las carpetas izquierda y derecha. |
 | **`stereo_calibration.py`** | Calibra individualmente cada cámara, calcula la rotación ($\mathbf{R}$) y traslación ($\mathbf{T}$) entre ellas, genera los mapas de rectificación epipolar y exporta la matriz $\mathbf{Q}$ hacia `stereoMap.xml`. |
 | **`stereoMap.xml`** | Archivo de configuración generado automáticamente con las tablas de remapeo (`stereoMapL_x/y`, `stereoMapR_x/y`) y la matriz $\mathbf{Q}$ calibrada en milímetros. |
 | **`calibration.py`** | Módulo auxiliar que carga `stereoMap.xml` desde la ruta local del proyecto y expone la función `undistortRectify()` junto con la matriz `Q`. |
