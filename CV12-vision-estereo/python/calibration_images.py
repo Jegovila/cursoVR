@@ -1,8 +1,8 @@
 import cv2
 
 
-cap = cv2.VideoCapture(1, cv2.CAP_DSHOW)
-cap2 = cv2.VideoCapture(2, cv2.CAP_DSHOW)
+cap = cv2.VideoCapture(2, cv2.CAP_DSHOW)
+cap2 = cv2.VideoCapture(3, cv2.CAP_DSHOW)
 
 # Enfoque manual en caso de ser necesario
 cap.set(cv2.CAP_PROP_AUTOFOCUS, 2)
@@ -31,3 +31,7 @@ while cap.isOpened():
 
     cv2.imshow('Img 1',img)
     cv2.imshow('Img 2',img2)
+
+cap.release()
+cap2.release()
+cv2.destroyAllWindows()
