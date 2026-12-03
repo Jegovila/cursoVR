@@ -24,13 +24,13 @@ Pipeline completo en Python y OpenCV para calibración de cámaras estéreo, rec
 ### Paso 0: Preparación del entorno y hardware
 1. **Ubicación en disco local:** Clona o copia el proyecto en un disco local (`C:/` o `D:/`). Evita carpetas sincronizadas en la nube (como Google Drive o OneDrive), ya que su caché puede servir versiones desactualizadas de `stereoMap.xml`.
 2. **Montaje rígido:** Fija ambas cámaras sobre un soporte rígido. Si las cámaras se mueven o giran entre sí después de calibrar, deberás repetir el proceso.
-3. **Tablero de calibración:** Imprime un tablero de ajedrez de **`6x5` esquinas internas** (`7x6` cuadros) sobre una superficie plana y rígida. Mide con regla o vernier el lado exacto de cada cuadro (`27.0 mm`) y verifica que coincida con `tamano_cuadro_mm` en `stereo_calibration.py`.
+3. **Tablero de calibración:** Imprime un tablero de ajedrez, por ejemplo de **`6x5` esquinas internas** (`7x6` cuadros) sobre una superficie plana y rígida (se recomienda dimensión par x impar). Mide con regla o vernier el lado exacto de cada cuadro (`27.0 mm`) y verifica que coincida con `tamano_cuadro_mm` en `stereo_calibration.py`.
 4. **Identificación de índices USB:** Verifica en el código que `cap_left` y `cap_right` correspondan físicamente a la cámara izquierda y derecha vistas desde atrás de las cámaras hacia la escena. El enfoque automático se desactiva por código (`CAP_PROP_AUTOFOCUS` / propiedad `28`) para mantener fija la distancia focal $f$.
 
 ---
 
 ### Paso 1: Captura de imágenes del tablero (`calibration_images.py`)
-1. Asegúrate de tener las carpetas `I/` y `D/` dentro de la carpeta del proyecto (vacías si vas a realizar una calibración nueva).
+1. Asegúrate de tener las carpetas `Izquierda` y `Derecha` dentro de la carpeta del proyecto (vacías si vas a realizar una calibración nueva).
 2. Ejecuta el script de captura:
    ```bash
    python calibration_images.py
